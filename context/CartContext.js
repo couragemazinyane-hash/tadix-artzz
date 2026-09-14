@@ -42,6 +42,8 @@ export function CartProvider({ children }) {
           productId: product._id,
           name: product.name,
           price: product.price,
+          image: product.frontImage || null,
+          slug: product.slug?.current || null,
           size: variant?.size || null,
           color: variant?.color || null,
           quantity,

@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import { useCart } from '../context/CartContext'
+import BasketIcon from './BasketIcon'
 
 export default function Header() {
   const { count } = useCart()
@@ -16,7 +17,11 @@ export default function Header() {
 
       <nav className="nav-desktop">
         <Link href="/shop">Shop</Link>
-        <Link href="/cart">Cart ({count})</Link>
+        <Link href="/cart" className="nav-cart" aria-label={`Basket, ${count} items`}>
+          <BasketIcon />
+          <span>Basket</span>
+          {count > 0 && <span className="nav-cart-count">{count}</span>}
+        </Link>
       </nav>
 
       <button
