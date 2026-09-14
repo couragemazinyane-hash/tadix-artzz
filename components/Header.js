@@ -12,7 +12,6 @@ export default function Header() {
     <header className="site-header">
       <Link href="/" className="logo" onClick={() => setMenuOpen(false)}>
         <img src="/logo.png" alt="Tadix Artz" className="logo-mark" />
-        <img src="/wordmark.png" alt="Tadix Artz, Saints in Struggle" className="logo-wordmark" />
       </Link>
 
       <nav className="nav-desktop">

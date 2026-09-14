@@ -23,7 +23,6 @@ a { color: inherit; }
   color: inherit;
 }
 .logo-mark { height: 34px; width: auto; }
-.logo-wordmark { height: 30px; width: auto; }
 .nav-desktop a { margin-left: 24px; text-decoration: none; color: inherit; }
 .hamburger {
   display: none;
