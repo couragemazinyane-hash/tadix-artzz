@@ -11,9 +11,7 @@ export default async function HomePage() {
     <div className="page">
       <section className="hero">
         <img src="/logo.png" alt="Tadix Artz" className="hero-logo" />
-        <img src="/wordmark.png" alt="Tadix Artz" className="hero-wordmark" />
         <h1 className="hero-slogan">Saints in the Struggle</h1>
-        <p className="hero-sub">Oversized tees. Hand drawn art. Made for both sides of you.</p>
         <Link href="/shop" className="button">
           Shop the collection
         </Link>

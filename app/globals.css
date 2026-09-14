@@ -62,7 +62,6 @@ a { color: inherit; }
 
 .hero { padding: 50px 0 60px; text-align: center; border-bottom: 1px solid #eee; margin-bottom: 40px; }
 .hero-logo { height: 80px; width: auto; margin-bottom: 18px; }
-.hero-wordmark { height: 70px; width: auto; margin-bottom: 16px; display: block; margin-left: auto; margin-right: auto; }
 .hero-slogan {
   margin: 0 0 14px;
   font-size: 2.4rem;
