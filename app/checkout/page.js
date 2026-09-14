@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
 import { useCart } from '../../context/CartContext'
 import { buildWhatsAppOrderLink } from '../../lib/whatsapp'
+import { formatPrice } from '../../lib/currency'
 
 export default function CheckoutPage() {
   const { items, total, clearCart } = useCart()
@@ -45,9 +46,18 @@ export default function CheckoutPage() {
   }
 
   return (
-    <div className="page">
-      <h1>Checkout</h1>
-      <p>Fill in your details, then confirm your order on WhatsApp.</p>
+    <div className="page bag-page">
+      <div className="bag-head">
+        <h1 className="bag-title">Checkout</h1>
+        <p className="bag-sub">Fill in your details, then confirm on WhatsApp</p>
+      </div>
+
+      <div className="checkout-summary">
+        <div className="bag-summary-row bag-summary-total">
+          <span>Total</span>
+          <span>{formatPrice(total)}</span>
+        </div>
+      </div>
 
       <form onSubmit={handleSubmit} className="checkout-form">
         <label>
@@ -74,7 +84,7 @@ export default function CheckoutPage() {
           </select>
         </label>
 
-        <button type="submit" className="button">
+        <button type="submit" className="button button-block button-pill">
           Send order on WhatsApp
         </button>
         <p className="checkout-note">You will confirm your order and payment directly with us on WhatsApp.</p>
@@ -82,7 +92,7 @@ export default function CheckoutPage() {
 
       {fallbackLink && (
         <p className="fallback-note">
-          If WhatsApp didn't open automatically,{' '}
+          If WhatsApp didn&apos;t open automatically,{' '}
           <a href={fallbackLink} target="_blank" rel="noreferrer">
             tap here to send your order
           </a>
