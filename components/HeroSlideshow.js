@@ -50,12 +50,7 @@ export default function HeroSlideshow() {
       <div className="hero-slide-overlay" />
       <div className="hero-slide-caption">
         <span>By Tadix Artz</span>
-        <strong>Made for the ones who walk their own way.</strong>
-      </div>
-      <div className="hero-slide-dots" aria-hidden="true">
-        {slides.map((slide, index) => (
-          <span key={slide.src} className={index === activeIndex ? 'is-active' : ''} />
-        ))}
+        <strong className="brand-title">Tadix Artz</strong>
       </div>
     </div>
   )
