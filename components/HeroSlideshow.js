@@ -51,6 +51,7 @@ export default function HeroSlideshow() {
       <div className="hero-slide-caption">
         <span>By Tadix Artz</span>
         <strong className="brand-title">Tadix Artz</strong>
+        <p className="hero-quote">An external expression of an internal world, where obscurity becomes art, and silence acquires a language of its own.</p>
       </div>
     </div>
   )

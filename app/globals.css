@@ -177,6 +177,15 @@ h1, h2, h3 { color: var(--text); }
 }
 .hero-slide-caption span { font-size: 0.85rem; letter-spacing: 0.16em; text-transform: uppercase; }
 .hero-slide-caption strong { max-width: 420px; font-size: clamp(2rem, 6vw, 4.5rem); line-height: 0.95; }
+.hero-quote {
+  max-width: 470px;
+  margin: 10px 0 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: clamp(0.85rem, 1.7vw, 1.05rem);
+  font-style: italic;
+  line-height: 1.45;
+  letter-spacing: 0.015em;
+}
 
 .hero-logo {
   height: 80px;
@@ -429,4 +438,5 @@ h1, h2, h3 { color: var(--text); }
   .hero-slideshow { height: 76vh; min-height: 520px; }
   .hero-slide-caption { left: 18px; bottom: 28px; }
   .hero-slide-caption strong { font-size: 3.2rem; }
+  .hero-quote { max-width: calc(100vw - 36px); font-size: 0.88rem; }
 }
