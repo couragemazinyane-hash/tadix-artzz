@@ -36,12 +36,19 @@ export default function Header() {
       </button>
 
       {menuOpen && (
-        <div className="nav-mobile">
-          <Link href="/shop" onClick={() => setMenuOpen(false)}>Shop</Link>
+        <>
+          <button
+            className="nav-backdrop"
+            aria-label="Close menu"
+            onClick={() => setMenuOpen(false)}
+          />
+          <div className="nav-mobile">
+            <Link href="/shop" onClick={() => setMenuOpen(false)}>Shop</Link>
           <Link href="/cart" onClick={() => setMenuOpen(false)}>Cart ({count})</Link>
           <Link href="/returns" onClick={() => setMenuOpen(false)}>Shipping and returns</Link>
-          <Link href="/contact" onClick={() => setMenuOpen(false)}>Contact</Link>
-        </div>
+            <Link href="/contact" onClick={() => setMenuOpen(false)}>Contact</Link>
+          </div>
+        </>
       )}
     </header>
   )

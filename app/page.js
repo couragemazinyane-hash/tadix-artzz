@@ -10,9 +10,9 @@ export default async function HomePage() {
   return (
     <div className="page">
       <section className="hero">
-        <img src="/logo.png" alt="Tadix Artz" className="hero-logo" />
-        <h1 className="hero-slogan brand-title">TADIX ARTZ</h1>
-        <Link href="/shop" className="button">
+        <img src="/logo.png" alt="Tadix Artz" className="hero-logo hero-reveal hero-reveal-logo" />
+        <h1 className="hero-slogan brand-title hero-reveal hero-reveal-title">TADIX ARTZ</h1>
+        <Link href="/shop" className="button hero-reveal hero-reveal-button">
           Shop the collection
         </Link>
       </section>
