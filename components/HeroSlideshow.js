@@ -48,8 +48,8 @@ export default function HeroSlideshow() {
         />
       ))}
       <div className="hero-slide-overlay" />
+      <img src="/wordmark.png" alt="Tadix Artz" className="hero-wordmark-watermark" />
       <div className="hero-slide-caption">
-        <img src="/logo.png" alt="Tadix Artz" className="hero-watermark" />
         <p className="hero-quote">An external expression of an internal world, where obscurity becomes art, and silence acquires a language of its own.</p>
       </div>
     </div>
