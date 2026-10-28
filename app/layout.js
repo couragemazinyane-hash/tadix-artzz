@@ -16,12 +16,21 @@ export const metadata = {
   title: 'Tadix Artz',
   description: 'Tadix Artz apparel. Made for both sides of you.',
   icons: {
-    icon: [
-      { url: '/favicon-32.png', sizes: '32x32', type: 'image/png' },
-      { url: '/favicon-16.png', sizes: '16x16', type: 'image/png' },
-    ],
-    shortcut: '/favicon.ico',
-    apple: '/favicon-180.png',
+    icon: [{ url: '/app-icon.png', type: 'image/png' }],
+    shortcut: '/app-icon.png',
+    apple: '/app-icon.png',
+  },
+  openGraph: {
+    title: 'Tadix Artz',
+    description: 'Tadix Artz apparel. Made for both sides of you.',
+    type: 'website',
+    images: [{ url: '/app-icon.png', width: 960, height: 1280, alt: 'Tadix Artz character' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Tadix Artz',
+    description: 'Tadix Artz apparel. Made for both sides of you.',
+    images: ['/app-icon.png'],
   },
 }
 
