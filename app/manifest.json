@@ -1,0 +1,17 @@
+{
+  "name": "Tadix Artz",
+  "short_name": "Tadix Artz",
+  "description": "Tadix Artz apparel. Made for both sides of you.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0d0d",
+  "theme_color": "#0d0d0d",
+  "icons": [
+    {
+      "src": "/app-icon.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
