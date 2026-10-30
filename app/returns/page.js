@@ -39,11 +39,6 @@ export default function ReturnsPage() {
         soon as possible so we can put it right.
       </p>
 
-      <p className="legal-disclaimer">
-        This page is a general template and has not been reviewed by a
-        lawyer. Please have it checked by a qualified professional before
-        relying on it.
-      </p>
     </div>
   )
 }
