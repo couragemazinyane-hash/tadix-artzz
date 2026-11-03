@@ -201,37 +201,17 @@ h1, h2, h3 { color: var(--text); }
   backdrop-filter: blur(14px) saturate(120%);
   -webkit-backdrop-filter: blur(14px) saturate(120%);
 }
-.hero-top-branding {
+.hero-wordmark-watermark {
   position: absolute;
   top: 26px;
   right: 30px;
   z-index: 2;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 8px;
-}
-.hero-wordmark-watermark {
   width: clamp(92px, 15vw, 150px);
   height: auto;
   opacity: 0.2;
   filter: grayscale(1) brightness(0) invert(1);
   mix-blend-mode: screen;
   user-select: none;
-}
-.hero-mark-watermark {
-  width: 28px;
-  height: auto;
-  opacity: 0.18;
-  filter: grayscale(1) brightness(0) invert(1);
-  mix-blend-mode: screen;
-}
-.hero-quote-wordmark {
-  width: clamp(130px, 24vw, 220px);
-  height: auto;
-  opacity: 0.72;
-  filter: grayscale(1) brightness(0) invert(1);
-  mix-blend-mode: screen;
 }
 .hero-quote {
   max-width: 470px;
@@ -538,9 +518,6 @@ h1, h2, h3 { color: var(--text); }
   .hero-slogan { font-size: 2.6rem; }
   .hero-slideshow { height: 76vh; min-height: 520px; }
   .hero-slide-caption { left: 18px; bottom: 28px; }
-  .hero-top-branding { top: 20px; right: 18px; gap: 6px; }
-  .hero-wordmark-watermark { width: 108px; }
-  .hero-mark-watermark { width: 22px; }
-  .hero-quote-wordmark { width: 150px; }
+  .hero-wordmark-watermark { top: 20px; right: 18px; width: 108px; }
   .hero-quote { max-width: calc(100vw - 36px); font-size: 0.88rem; }
 }
